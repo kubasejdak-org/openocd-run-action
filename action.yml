@@ -21,6 +21,7 @@ runs:
     - uses: actions/download-artifact@v8
       with:
         name: build-${{ inputs.artifact }}
+
     - name: run openocd
       shell: bash
       run: |
